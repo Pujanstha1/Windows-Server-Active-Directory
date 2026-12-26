@@ -43,7 +43,6 @@ A hands-on home lab demonstrating how a small organisation can centrally manage 
 - [15. Useful commands](#15-useful-commands)
 - [16. Lab completion checklist](#16-lab-completion-checklist)
 - [17. Lab versus production](#17-lab-versus-production)
-- [18. Screenshots](#18-screenshots)
 - [References](#references)
 
 ---
