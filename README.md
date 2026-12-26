@@ -56,7 +56,7 @@ windows-server-active-directory-labs/
 │
 ├── labs/
 │   ├── 01-virtualization-and-vm-setup/
-│   ├── 02-install-active-directory/
+│   ├── 02-active-directory-domain-services/
 │   ├── 03-configure-dns/
 │   ├── 04-domain-join/
 │   ├── 05-users-groups-and-ou/
@@ -79,7 +79,7 @@ Each lab contains its own README documenting:
 - Issues encountered and troubleshooting
 - Final outcomes and skills demonstrated
 
-## Skills Being Developed
+## Skills Developed
 
 ### Virtualization & Infrastructure
 - VMware virtual machine deployment and configuration
