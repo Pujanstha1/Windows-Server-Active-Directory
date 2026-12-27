@@ -604,6 +604,7 @@ nslookup ad.southerncross.test
 A ping failure does not always mean the domain will fail; ICMP can be blocked by a firewall. DNS resolution is essential for locating the domain controller.
 
 <img src="screenshots/ping.png" alt="Client connectivity tests" width="600">
+
 ### 11.4 Join the domain
 
 1. Press `Win + R`.
@@ -822,11 +823,11 @@ To test, open **Command Prompt** and run ping `ad.southerncross.test`. There's n
 
 #### Join the domain (on the client)
 
-1. Press Win + R, type sysdm.cpl and press Enter.
-2. On the Computer Name tab, click Change.
-3. Select Domain, enter ad.southerncross.test and click OK.
-4. Enter the domain admin username and password, for example Administrator@ad.southerncross.test.
-5. After the welcome message, click OK and restart.
+1. Press **Win + R**, type `sysdm.cpl` and press **Enter**.
+2. On the **Computer Name** tab, click `Change`.
+3. Select **Domain**, enter `ad.southerncross.test` and click **OK**.
+4. Enter the domain admin **username** and **password**, for example `Administrator@ad.southerncross.test`.
+5. After the welcome message, click **OK** and `restart`.
 
 **Verify:** on the DC, run `dsa.msc` and open the Computers container. `WIN11-PC001` should be listed (press F5 if it isn't).
 
